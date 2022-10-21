@@ -1,6 +1,12 @@
 # Ruth's Documentation Template
 
+## Table of Content
 
+[Title 1- Table](#Table)
+
+[Title 2- Image](#Image)
+
+[Title 3- Email Link](#Email-link)
 ## Table.
 This section displays a table.
 |column 1|Column 2|Column 3|
