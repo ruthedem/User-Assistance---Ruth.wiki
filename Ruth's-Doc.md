@@ -28,8 +28,8 @@ For questions about this document please reach the author on [ruthedemekong@gmai
 
 ## Video Link
 <div align="left">
-      <a href="https://m.youtube.com/watch?v=LtCGmKPSRYU">
-         <img src="https://img.youtube.com/vi/LtCGmKPSRYU/0.jpg" style="width:100%;">
+      <a href="https://m.youtube.com/watch?v=CSK5eApRGwQ">
+         <img src="https://img.youtube.com/vi/CSK5eApRGwQ/0.jpg" style="width:100%;">
       </a>
 </div>
 
