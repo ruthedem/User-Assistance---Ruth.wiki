@@ -1,12 +1,15 @@
 # Ruth's Documentation Template
 
-## Table of Content
+# Table of Content
 
-[Title 1- Table](#Table)
+[1- Table](#Table)
 
-[Title 2- Image](#Image)
+[2- Image](#Image)
 
-[Title 3- Email Link](#Email-link)
+[3- Email Link](#Email-link)
+
+[4- Video Link](#Video-Link)
+
 ## Table
 This section displays a table.
 |column 1|Column 2|Column 3|
